@@ -1,0 +1,211 @@
+Got it—VCI-Viki sounds fun 😄
+Here’s an updated, ready-to-paste Replit prompt that includes the device.
+
+You can just copy this whole thing into Replit’s AI:
+
+
+---
+
+Prompt for Replit:
+
+Create a modern, responsive one-page landing website for a startup called Vahnara (pronounced “Vanara”).
+
+Vahnara is a real-world social gaming app that combines elements of Strava (for running/activity tracking) and Pokémon GO (for AR exploration and raids). Its purpose is to help people connect in real life through jogging, events, parties, raids, and AR-based item collection.
+
+There is also a physical gadget like a Pokéball called VCI-Viki.
+VCI-Viki is a small device that players will eventually use together with the app in the real world (it’s still being developed). It should feel special and central to the world of Vahnara.
+
+Tech stack
+
+Use HTML, CSS, and JavaScript only (no frameworks required).
+
+Page must be responsive and look good on mobile and desktop.
+
+Clean, modern design with a dark-on-light or light-on-dark palette, rounded buttons, and smooth section spacing.
+
+Use semantic HTML (header, section, footer, etc.).
+
+
+Layout & Sections
+
+(A) Hero Section (top)
+
+Big title:
+“Vahnara – Turn Real Life Into a Social Game”
+
+Subtitle explaining:
+“Join jogs, parties, events, and AR raids in your city. A mix of Strava and Pokémon GO, made for real-world connections.”
+
+Short paragraph describing Vahnara as a real-world social game for jogging, events, AR raids, and collecting items.
+
+A main call-to-action button: “Email for Early Access”
+
+This should use mailto: with a placeholder email like founder@vahnara.app which I can easily change in the code.
+
+
+Optional: a simple mock phone screen or illustration area (just a styled box or placeholder image).
+
+
+(B) “What is Vahnara?” Section
+
+Heading: “What is Vahnara?”
+
+Paragraph explaining that Vahnara is a real-world social game where users can:
+
+Go for jogs and runs together
+
+Join events, parties, and small meetups
+
+Team up for AR raids and challenges
+
+Collect virtual items and rewards
+
+
+Use bullet points for clarity and nice spacing.
+
+
+(C) “How It Works” Section
+
+Heading: “How It Works”
+
+A 3-step layout (cards or icon-style boxes):
+
+1. Create your profile – choose your interests (running, walking, parties, exploring, etc.).
+
+
+2. Join real-world activities – see nearby jogs, events, and AR raids on a map.
+
+
+3. Play, connect, and collect – meet people, complete challenges, collect items, and earn rewards.
+
+
+
+
+(D) Features Section
+
+Heading: “Key Features”
+
+Create 4 feature cards/blocks:
+
+AR Raids & Collectibles – team up for challenges in real-world locations.
+
+Activity Groups – running, walking, cycling, etc.
+
+Events & Parties – social hangouts and themed meetups.
+
+Real-World Progress Tracking – track runs and movement similar to Strava, but more social and playful.
+
+
+
+(E) VCI-Viki Device Section
+
+This is a dedicated section for the gadget.
+
+Heading: “Meet VCI-Viki”
+
+Short text explaining:
+
+VCI-Viki is a companion device for Vahnara, inspired by the idea of a Pokéball.
+
+It’s a small gadget that players will carry in real life during runs, events, and raids.
+
+It is currently in development, and early community members may get a chance to test it.
+
+
+Include bullet points like:
+
+“Designed for real-world adventures”
+
+“Connects your physical movement to in-game rewards” (conceptual)
+
+“Planned future features like feedback, lights, or interactions with AR events” (conceptual, no need for real hardware details)
+
+
+Visually:
+
+Create a card or highlight block with a simple placeholder illustration area (e.g., a circle/rounded shape with a gradient) that represents the device.
+
+Add a small label like “Prototype in development” under or near the device card.
+
+
+
+(F) “Who Is Vahnara For?” Section
+
+Heading: “Who Is Vahnara For?”
+
+Short paragraph + bullet list:
+
+Runners and joggers who don’t want to go alone
+
+People new to a city
+
+Students and young professionals
+
+Gamers who like AR and real-world quests
+
+
+
+(G) Early Access / Email Interest Section
+
+Heading: “Get Early Access”
+
+Text explaining that Vahnara and the VCI-Viki device are in development and we’re looking for early users and testers.
+
+Ask visitors to send an email with their:
+
+Name
+
+City
+
+How they’d like to use Vahnara and VCI-Viki
+
+
+A clear button or link: “Email Your Interest”
+
+Use mailto:founder@vahnara.app?subject=Vahnara%20Early%20Access (I will update this later).
+
+
+Make this section visually stand out (e.g., different background color).
+
+
+(H) Vision / About Section
+
+Heading: “Our Vision”
+
+Short paragraph about:
+
+Using technology to bring people together offline
+
+Encouraging movement, outdoor activity, and real-life social connections
+
+Turning the city into a playful map filled with challenges, raids, and rewards.
+
+
+
+(I) Footer
+
+Simple footer with:
+
+Text like: © [Current Year] Vahnara. All rights reserved.
+
+Email again as a contact: founder@vahnara.app (as a mailto: link).
+
+
+
+Design Details
+
+Use a modern, clean font (system font stack or a Google Font).
+
+Rounded buttons and cards.
+
+Smooth scrolling when clicking navigation links (e.g., nav links for Hero, How It Works, Features, VCI-Viki, Early Access).
+
+Keep JavaScript minimal: only what’s needed for smooth scrolling or small interactions.
+
+Clearly organized CSS with comments per section.
+
+
+
+---
+
+If you want, next I can generate the full HTML/CSS/JS code directly for you instead of using Replit AI.
